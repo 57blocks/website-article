@@ -5,7 +5,6 @@ author:
   [
     "Diogo Silveira",
     "Wei Wang",
-    "Bin Li",
     "Leo Meng",
     "Eva Song",
   ]
